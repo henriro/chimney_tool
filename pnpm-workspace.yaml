@@ -1,0 +1,10 @@
+packages:
+  - .
+nodeLinker: hoisted
+packageImportMethod: copy
+enableGlobalVirtualStore: false
+storeDir: .sites-runtime/pnpm-store
+cacheDir: .sites-runtime/pnpm-cache
+updateNotifier: false
+minimumReleaseAgeExclude:
+  - lucide-react@1.83.0
